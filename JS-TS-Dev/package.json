@@ -1,0 +1,20 @@
+{
+  "name": "system-task-and-sensor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "dotenv": "^18.0.10",
+    "firebase": "^13.4.0",
+    "systeminformation": "^5.33.31"
+  }
+}
